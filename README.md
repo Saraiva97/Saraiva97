@@ -60,10 +60,20 @@
 
 <br>
 
+<!-- Cobrinha dos Commits (Gerada pela GitHub Action abaixo) -->
 <div align="center">
-  <a href="https://github.com/Saraiva97">
-    <img width="100%" alt="Coding Time" src="https://github.com/Saraiva97/Saraiva97/assets/93497276/1e5c291b-ef82-4241-b7df-6a74371c7a78" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saraiva97/Saraiva97/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Saraiva97/Saraiva97/output/github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha de contribuições" src="https://raw.githubusercontent.com/Saraiva97/Saraiva97/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br>
+
+<!-- Substituto do GIF antigo: Banner dinâmico de Citação Dev -->
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="100%" alt="Dev Quote" />
 </div>
 
 ---
