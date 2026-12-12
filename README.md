@@ -18,6 +18,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Saraiva97&label=VISITAS+NO+PERFIL&color=38bdf8&style=flat-square" alt="Contador de Visitas" />
+</p>
+
 ---
 
 ### 🛠️ Stack Tecnológica
@@ -41,6 +45,37 @@
 
 ---
 
+### 🚀 Projetos em Destaque
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Saraiva97/Saraiva97portifolio">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saraiva97&repo=Saraiva97portifolio&bg_color=0D1021&border_color=1E293B&title_color=38BDF8&icon_color=F59E0B&text_color=E2E8F0&border_radius=14" alt="Portfólio Oficial" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Saraiva97">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Saraiva97&repo=Saraiva97&bg_color=0D1021&border_color=1E293B&title_color=38BDF8&icon_color=F59E0B&text_color=E2E8F0&border_radius=14" alt="Profile README" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+> 💡 **Dica:** Na vitrine acima, basta trocar `repo=Saraiva97` pelo nome exato de outros repositórios públicos seus (como o do *Mestre do Campo Harmônico* ou *Antônimos em Inglês*) para exibi-los como cards clicáveis.
+
+---
+
+### 🏆 Conquistas & Troféus
+
+<div align="center">
+  <a href="https://github.com/Saraiva97">
+    <img src="https://github-profile-trophy.vercel.app/?username=Saraiva97&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" width="100%" alt="Troféus GitHub" />
+  </a>
+</div>
+
+---
+
 ### 📊 Métricas & Atividade
 
 <div align="center">
@@ -58,25 +93,11 @@
   </a>
 </div>
 
-<br>
-
-<!-- Cobrinha dos Commits (Gerada pela GitHub Action abaixo) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saraiva97/Saraiva97/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Saraiva97/Saraiva97/output/github-contribution-grid-snake.svg" />
-    <img alt="Cobrinha de contribuições" src="https://raw.githubusercontent.com/Saraiva97/Saraiva97/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<br>
-
-<!-- Substituto do GIF antigo: Banner dinâmico de Citação Dev -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true" width="100%" alt="Dev Quote" />
-</div>
-
 ---
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Citação Dev" />
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:4f46e5,100:090b16&height=100&section=footer&text=Obrigado%20pela%20visita!%20🚀&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" alt="Footer" />
